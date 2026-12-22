@@ -1,0 +1,6 @@
+MX quartzlantern.is-cod.in 10 mx1.forwardemail.net 3600
+MX quartzlantern.is-cod.in 20 mx2.forwardemail.net 3600
+TXT quartzlantern.is-cod.in "forward-email=1179229492@qq.com" 3600
+
+
+
